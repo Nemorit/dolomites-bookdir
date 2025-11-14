@@ -7,8 +7,12 @@
  * See a full list of supported triggers at https://firebase.google.com/docs/functions
  */
 
-import {onRequest} from "firebase-functions/v2/https";
-import * as logger from "firebase-functions/logger";
+// Import additional function triggers as needed:
+// import {onRequest} from "firebase-functions/v2/https";
+// import * as logger from "firebase-functions/logger";
+
+// Export Genkit AI functions
+export {menuSuggestion} from "./genkit-sample";
 
 // Start writing functions
 // https://firebase.google.com/docs/functions/typescript
